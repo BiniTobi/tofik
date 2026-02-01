@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tofik Gold - Premium Jewelry & Accessories</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-area">
+                <h1 class="logo">Tofik Gold</h1>
+                <p class="tagline">Elegance Crafted in Gold & Silver</p>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#rings">Rings</a></li>
+                    <li><a href="#chains">Chains</a></li>
+                    <li><a href="#earrings">Earrings</a></li>
+                    <li><a href="#bracelets">Bracelets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Menu -->
+    <div class="mobile-nav">
+        <ul>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#rings">Rings</a></li>
+            <li><a href="#chains">Chains</a></li>
+            <li><a href="#earrings">Earrings</a></li>
+            <li><a href="#bracelets">Bracelets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Timeless Jewelry for <span class="highlight">Every Occasion</span></h2>
+                <p>Discover our exclusive collection of handcrafted gold and silver jewelry, designed to bring elegance to your everyday life.</p>
+                <a href="#rings" class="btn">Shop Collection</a>
+            </div>
+            <div class="hero-image">
+                <!-- Using your gold1.png image -->
+                <img src="gold1.png" alt="Tofik Gold Jewelry" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Featured Collection</h2>
+            <p class="section-subtitle">Handpicked jewelry that combines tradition with modern design</p>
+            
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="rings">Rings</button>
+                <button class="filter-btn" data-filter="chains">Chains</button>
+                <button class="filter-btn" data-filter="earrings">Earrings</button>
+                <button class="filter-btn" data-filter="bracelets">Bracelets</button>
+            </div>
+            
+            <!-- Product Grid -->
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="rings">
+                    <div class="product-image">
+                        <!-- Using your gold1.png image -->
+                        <img src="gold1.png" alt="Golden Elegance Ring">
+                        <span class="product-badge">Best Seller</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Golden Elegance Ring</h3>
+                        <p class="product-desc">24K gold ring with intricate traditional design</p>
+                        <div class="product-price">18,500 ETB</div>
+                        <button class="add-to-cart" data-id="1" data-name="Golden Elegance Ring" data-price="18500">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card" data-category="chains">
+                    <div class="product-image">
+                        <!-- Using your gold2.png image -->
+                        <img src="gold2.png" alt="Silver Diamond Chain">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Silver Diamond Chain</h3>
+                        <p class="product-desc">Sterling silver chain with diamond accents</p>
+                        <div class="product-price">12,800 ETB</div>
+                        <button class="add-to-cart" data-id="2" data-name="Silver Diamond Chain" data-price="12800">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card" data-category="earrings">
+                    <div class="product-image">
+                        <!-- Using your gold3.jpg image -->
+                        <img src="gold3.jpg" alt="Gold Hoop Earrings">
+                        <span class="product-badge">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Gold Hoop Earrings</h3>
+                        <p class="product-desc">Elegant 18K gold hoops with safety lock</p>
+                        <div class="product-price">9,750 ETB</div>
+                        <button class="add-to-cart" data-id="3" data-name="Gold Hoop Earrings" data-price="9750">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card" data-category="bracelets">
+                    <div class="product-image">
+                        <!-- Using your gold1.png image -->
+                        <img src="gold1.png" alt="Classic Gold Bracelet">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Classic Gold Bracelet</h3>
+                        <p class="product-desc">Handmade gold bracelet with traditional patterns</p>
+                        <div class="product-price">22,300 ETB</div>
+                        <button class="add-to-cart" data-id="4" data-name="Classic Gold Bracelet" data-price="22300">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="product-card" data-category="rings">
+                    <div class="product-image">
+                        <!-- Using your gold2.png image -->
+                        <img src="gold2.png" alt="Diamond Solitaire Ring">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Diamond Solitaire Ring</h3>
+                        <p class="product-desc">Exquisite diamond ring set in white gold</p>
+                        <div class="product-price">42,500 ETB</div>
+                        <button class="add-to-cart" data-id="5" data-name="Diamond Solitaire Ring" data-price="42500">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="product-card" data-category="chains">
+                    <div class="product-image">
+                        <!-- Using your gold3.jpg image -->
+                        <img src="gold3.jpg" alt="Golden Rope Chain">
+                        <span class="product-badge">Sale</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Golden Rope Chain</h3>
+                        <p class="product-desc">22K gold rope chain with secure clasp</p>
+                        <div class="product-price">16,800 ETB <span class="old-price">19,500 ETB</span></div>
+                        <button class="add-to-cart" data-id="6" data-name="Golden Rope Chain" data-price="16800">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Your Shopping Cart</h3>
+                <span class="close-cart">&times;</span>
+            </div>
+            <div class="cart-body">
+                <div class="cart-empty">
+                    <i class="fas fa-shopping-bag"></i>
+                    <p>Your cart is empty</p>
+                </div>
+                <div class="cart-items">
+                    <!-- Cart items will be added here dynamically -->
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span class="total-price">0 ETB</span>
+                </div>
+                <button class="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Seller Directly</h2>
+            <p class="section-subtitle">Interested in our collection? Contact us for custom orders or wholesale inquiries</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+251 911738854</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contact@tofikgold.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Addis Ababa, Ethiopia</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Tofik Gold</h2>
+                    <p>Elegant jewelry since 2010</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#rings">Rings</a></li>
+                        <li><a href="#chains">Chains</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Tofik Gold. All rights reserved. | Designed for demonstration</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Success Modal -->
+    <div class="order-modal">
+        <div class="order-content">
+            <i class="fas fa-check-circle"></i>
+            <h3>Order Placed Successfully!</h3>
+            <p>Thank you for your purchase. We'll contact you shortly for order confirmation and payment details.</p>
+            <button class="close-order">Continue Shopping</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
